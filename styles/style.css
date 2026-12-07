@@ -35,7 +35,7 @@
 }
 
 .header__logo {
-  font-size: var(--logo-size);
+  font-size: min(var(--logo-size), 14vi);
 }
 
 .header__title {
