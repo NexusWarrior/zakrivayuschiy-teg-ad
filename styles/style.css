@@ -265,3 +265,9 @@
     padding-inline: clamp(18px, 10.67vi, 40px);
   }
 }
+
+.header__logo,
+.header__title {
+  font-weight: 400;
+  line-height: 1;
+}

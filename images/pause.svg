@@ -139,7 +139,7 @@
 <path fill="#1c1933" d="M90 68v-7h1v2h1v2h1v2z"/>
 <path fill="#1c1933" d="M82 67v-6h1v2h1v2h1v2z"/>
 <path fill="#1c1933" d="M19 64v-5h1v2h1v2h1v2z"/>
-<g transform="translate(25 60)">
+<g transform="translate(6 39) scale(1.58 1.65)">
 <path fill="#141526" opacity="0.65" d="M0 15h54v4h-54z"/>
 <path fill="#202035" d="M1 4h3V1h27v2h8v3h5v4h5v4h2v5H0v-5h1z"/>
 <path fill="#bc8c80" d="M3 5h3V3h25v2h8v3h4v4h5v4h1v1H2v-4h1z"/>
