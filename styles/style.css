@@ -121,13 +121,27 @@
   gap: 4px;
 }
 
-.card__image_filter-saturation { filter: saturate(340%); }
-.card__image_filter-gray { filter: grayscale(80%); }
-.card__image_filter-hue { filter: hue-rotate(25deg); }
-.card__image_filter-invert { filter: invert(75%); }
-.card__image_filter-sepia { filter: sepia(80%); }
-.card__image_filter-blur { filter: blur(1.5px); }
-.card__image_filter-mix { filter: hue-rotate(90deg) contrast(160%) saturate(170%); }
+.card__image_filter-saturation {
+  filter: saturate(340%);
+}
+.card__image_filter-gray {
+  filter: grayscale(80%);
+}
+.card__image_filter-hue {
+  filter: hue-rotate(25deg);
+}
+.card__image_filter-invert {
+  filter: invert(75%);
+}
+.card__image_filter-sepia {
+  filter: sepia(80%);
+}
+.card__image_filter-blur {
+  filter: blur(1.5px);
+}
+.card__image_filter-mix {
+  filter: hue-rotate(90deg) contrast(160%) saturate(170%);
+}
 
 .button {
   position: relative;
