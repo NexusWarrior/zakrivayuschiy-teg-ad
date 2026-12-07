@@ -128,3 +128,140 @@
 .card__image_filter-sepia { filter: sepia(80%); }
 .card__image_filter-blur { filter: blur(1.5px); }
 .card__image_filter-mix { filter: hue-rotate(90deg) contrast(160%) saturate(170%); }
+
+.button {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  overflow: hidden;
+  border: 2px solid currentColor;
+  padding: 0;
+  color: var(--color-text);
+  font-family: var(--font-accent);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 0.9;
+  background-color: var(--color-surface);
+  cursor: pointer;
+  transition: box-shadow 0.3s ease;
+}
+
+/* Чёрная подложка въезжает слева. Difference инвертирует только текст и иконку. */
+.button::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background-color: var(--color-text);
+  transform: translateX(-100%);
+  transition: transform 0.5s ease-in-out;
+  content: '';
+}
+
+.button:hover::before {
+  transform: translateX(0);
+}
+
+.button__text,
+.save-button__icon {
+  color: var(--color-surface);
+  mix-blend-mode: difference;
+}
+
+.button:focus {
+  outline: none;
+  box-shadow: 2px 2px 0 var(--color-text);
+}
+
+.card__like-button {
+  inline-size: 130px;
+  min-block-size: 38px;
+}
+
+.card__icon-button {
+  display: grid;
+  place-items: center;
+  inline-size: 40px;
+  block-size: 38px;
+  border: 2px solid transparent;
+  padding: 0;
+  background-color: transparent;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+}
+
+.card__icon-button:focus {
+  outline: none;
+}
+
+.card__icon-button:focus-visible {
+  border-color: var(--color-heart-contour);
+}
+
+.save-button {
+  min-inline-size: 335px;
+  min-block-size: 55px;
+  padding: 15px 20px;
+}
+
+.save-button__icon {
+  flex: none;
+}
+
+.save-dialog {
+  display: none;
+  grid-template-columns: 39px minmax(0, 1fr);
+  align-items: center;
+  gap: 30px 20px;
+  inline-size: min(calc(100% - 34px), 353px);
+  max-inline-size: none;
+  border: 2px solid var(--color-text);
+  padding: 30px;
+  color: var(--color-text);
+  font-family: var(--font-accent);
+  font-size: 14px;
+  line-height: 1.5;
+  text-transform: uppercase;
+  background-color: var(--color-surface);
+}
+
+.save-dialog[open] {
+  display: grid;
+}
+
+.save-dialog::backdrop {
+  background-color: rgb(0 0 0 / 0.75);
+}
+
+.save-dialog__text {
+  overflow-wrap: anywhere;
+}
+
+.save-dialog__form {
+  grid-column: 1 / -1;
+}
+
+.save-dialog__button {
+  inline-size: 100%;
+  min-block-size: 38px;
+  text-transform: uppercase;
+}
+
+@media (width <= 375px) {
+  .save-button {
+    flex-direction: column;
+    min-inline-size: min(100%, 306px);
+    min-block-size: 84px;
+  }
+
+  .save-button__icon {
+    inline-size: 28px;
+    block-size: 28px;
+  }
+
+  .save-dialog {
+    padding-inline: clamp(18px, 10.67vi, 40px);
+  }
+}
