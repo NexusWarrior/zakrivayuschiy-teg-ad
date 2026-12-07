@@ -1,1 +1,18 @@
-/* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+:root {
+  --font-main: Inter, Arial, sans-serif;
+  --font-accent: 'Press Start 2P', fantasy;
+  --font-weight-base: 400;
+  --font-weight-title: 700;
+  --color-text: #000;
+  --color-surface: #fff;
+  --color-grid: #d3d3d3;
+  --color-background-start: #e7e7e7;
+  --color-background-end: #1a1a1a;
+  --color-heart-contour: #000;
+  --color-heart-fill: #f00;
+  --content-size: clamp(375px, calc(259.68px + 30.75vi), 700px);
+  --header-padding: clamp(120px, calc(117.16px + 0.75vi), 128px);
+  --logo-size: clamp(49px, calc(43.32px + 1.51vi), 65px);
+  --header-title-size: clamp(14px, calc(10.80px + 0.85vi), 23px);
+  --label-inset: clamp(11px, calc(6.07px + 1.31vi), 25px);
+}
