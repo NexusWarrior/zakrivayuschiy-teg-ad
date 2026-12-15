@@ -82,6 +82,15 @@
   object-fit: cover;
 }
 
+/* Широкая иллюстрация на первой карточке сохраняет исходные пропорции. */
+.card__image-container_wide {
+  aspect-ratio: auto;
+}
+
+.card__image-container_wide .card__image {
+  block-size: auto;
+}
+
 .card__label {
   position: absolute;
   z-index: 1;
