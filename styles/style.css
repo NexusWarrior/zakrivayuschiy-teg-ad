@@ -82,10 +82,6 @@
   aspect-ratio: 1 / 1;
 }
 
-/* Смещение квадратного кадра сохраняет кабину и заднюю часть кемпера. */
-.card__image_focus-right {
-  object-position: 85% center;
-}
 
 .card__label {
   position: absolute;
