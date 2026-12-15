@@ -72,23 +72,19 @@
   position: relative;
   overflow: hidden;
   border-block: 2px solid currentColor;
-  aspect-ratio: 1;
 }
 
 .card__image {
   display: block;
   inline-size: 100%;
-  block-size: 100%;
-  object-fit: cover;
-}
-
-/* Широкая иллюстрация на первой карточке сохраняет исходные пропорции. */
-.card__image-container_wide {
-  aspect-ratio: auto;
-}
-
-.card__image-container_wide .card__image {
   block-size: auto;
+  object-fit: cover;
+  aspect-ratio: 1 / 1;
+}
+
+/* Смещение квадратного кадра сохраняет кабину и заднюю часть кемпера. */
+.card__image_focus-right {
+  object-position: 85% center;
 }
 
 .card__label {
